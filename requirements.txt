@@ -6,7 +6,7 @@ ninja==1.11.1.1
 pybind11==2.13.4
 
 # Core ML/Deep Learning
-transformers==5.17.0
+transformers==5.25.0
 diffusers==0.38.0
 accelerate==1.15.0
 pytorch-lightning==2.6.1
@@ -43,7 +43,7 @@ pyyaml==6.0.2
 configargparse==1.7
 
 # Web Framework (for demo)
-gradio==6.30.0
+gradio==6.32.0
 fastapi==0.115.12
 uvicorn==0.34.3
 
